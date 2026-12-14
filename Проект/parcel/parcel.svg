@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 530 300">
+<defs>
+<linearGradient id="a" x2=".9" y2="1"><stop stop-color="#fff1d7"/><stop offset="1" stop-color="#e6af82"/></linearGradient>
+<linearGradient id="b" x2=".2" y2="1"><stop stop-color="#edbd91"/><stop offset="1" stop-color="#bb7757"/></linearGradient>
+<linearGradient id="c" x2=".9" y2=".3"><stop stop-color="#b17255"/><stop offset="1" stop-color="#774036"/></linearGradient>
+<linearGradient id="d"><stop stop-color="#561598"/><stop offset=".5" stop-color="#9f58e9"/><stop offset="1" stop-color="#6418aa"/></linearGradient>
+<filter id="blur" x="-50%" width="200%" y="-150%" height="400%"><feGaussianBlur stdDeviation="10"/></filter>
+<g id="box">
+<path fill="url(#a)" d="M0 50 112 0 250 43 145 101Z"/>
+<path fill="url(#b)" d="M0 50 145 101V222L0 164Z"/>
+<path fill="url(#c)" d="M145 101 250 43V156L145 222Z"/>
+<path fill="url(#d)" d="M58 70 166 17 194 26 87 81Z"/>
+<path fill="#4c128a" d="M58 70 87 81V199L58 187Z"/>
+<path fill="url(#d)" d="M42 31 64 21 208 66 187 78Z"/>
+<path fill="#340966" d="M187 78 208 66V182L187 196Z"/>
+<path fill="none" stroke="#fff" opacity=".45" d="M0 50 145 101 250 43M145 101V221"/>
+<g transform="matrix(1 .38 0 1 12 88)"><rect width="39" height="45" rx="3" fill="#fffaf1"/><path stroke="#403550" stroke-width="2" d="M5 8H29M5 13H21M5 20H34M6 26V40M10 26V40M17 26V40M21 26V40M28 26V40M33 26V40"/><path stroke="#403550" d="M13 26V40M24 26V40M31 26V40"/></g>
+<g transform="matrix(1 .38 0 1 97 125)"><rect width="37" height="37" rx="6" fill="#30d5c8"/><path d="M8 26V9l-5 6m5-6 5 6M26 26V9l-5 6m5-6 5 6M4 30H32" stroke="#1d0445" stroke-width="2.3" fill="none"/></g>
+</g></defs>
+<ellipse cx="274" cy="256" rx="170" ry="15" fill="#501989" opacity=".32" filter="url(#blur)"/>
+<path d="M-5 192C10 65 139 42 126 99S30 90 88 54Q185 -6 373 83" stroke="#784bb0" stroke-width="2" stroke-dasharray="6 7" fill="none"/>
+<use href="#box" transform="translate(172 18) scale(1.12)"/>
+<use href="#box" transform="translate(67 121) scale(.74)"/>
+<g transform="translate(325 35) rotate(-8 90 50)"><path fill="#fff" d="M0 38 181 0 86 103 62 66Z"/><path fill="#bbaddf" d="M62 66 181 0 86 103Z"/><path fill="#8263ba" d="M62 66 67 103 80 93 73 70 181 0Z"/><path fill="#f7f5ff" d="M73 70 181 0 114 114Z"/></g></svg>
